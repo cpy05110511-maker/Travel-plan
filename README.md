@@ -40,14 +40,6 @@ RoamWise uses a sophisticated multi-agent system where specialized AI agents col
 - ✅ **Flexibility**: Modify recommendations at any stage
 - ✅ **Trust**: No automated bookings without your explicit confirmation
 
-### Email Itinerary Feature
-
-Once your itinerary is finalized, you can receive it directly in your inbox:
-
-![Email Itinerary](images/itinerary-mail.png)
-
-The email includes your complete travel plan with all details, making it easy to access on the go.
-
 ## 🚀 Getting Started
 
 ### Prerequisites
@@ -60,8 +52,8 @@ The email includes your complete travel plan with all details, making it easy to
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/sumanentc/travel-planner.git
-   cd travel-planner
+   git clone https://github.com/cpy05110511-maker/Travel-plan.git
+   cd Travel-plan
    ```
 
 2. **Install dependencies using uv**
